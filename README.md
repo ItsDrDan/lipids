@@ -8,5 +8,6 @@ Study game for CHEM 3B lipids. Live at https://itsdrdan.github.io/lipids/
 - Links: `?topic=<id>` opens one topic (e.g. `?topic=omega`, `?topic=lab` for the hands-on build-and-break bench); the old `?mode=fa|bb|lip|mem|clin|exam` links from the textbook still work. `?course=3B` is accepted and ignored.
 - `meta.json` is the study hub card.
 - Desktop layout (2026-12-15): Desktop layout (1100 px and wider: laptops and desktops). The topic picker runs down the left and the play card sits beside it, so a question shows on the first screen (the card starts at about 300 px instead of 800 to 1,060). Skill Check Prep, "practice missed" and ?topic= links now scroll through the shared ddView helper, so they also move the page inside Canvas. Phones and tablets are unchanged.
+- (2026-12-30): 🎬 **Watch It Happen** button (shared `games/brand/watch.v1.js`): saponification. The animations live in the textbook repos; edit them there.
 
 Game design and chemistry by ItsDrDan. Code written with AI assistance (Claude) and checked by the author. © ItsDrDan, all rights reserved; free to play, reuse by permission only (see LICENSE).
